@@ -135,7 +135,7 @@ NaN delay-cause columns filled with 0, since a null there means "not a contribut
 | 4. Airport Network Performance Map | Busiest airports/states, geographic delay map |
 | 5. Flight Demand Trend Analysis | Seasonal demand, carrier market share, on-time funnel |
 
-Screenshots: [`dashboard/screenshots/`](dashboard/screenshots/)
+Screenshots: [`dashboard/screenshots/`]([dashboard/screenshots/](https://github.com/Harsh-Dubey0/US-Airline-On-Time-Performance-Analytics-2025-/tree/main/Dashboard))
 
 ### Headline Metrics (Page 1 — Executive Overview)
 

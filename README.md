@@ -1,8 +1,8 @@
-# ✈️ US Airline On-Time Performance Analytics (2025)
+# US Airline On-Time Performance Analytics (2025)
 
 End-to-end data analytics project on 480,000+ US domestic flight records — from raw CSV ingestion to a cloud PostgreSQL database, a 5-page Power BI dashboard, deep exploratory analysis in Python, and a delay-prediction machine learning model.
 
-## 📌 Project Status
+## Project Status
 
 | Phase | Description | Status |
 |---|---|---|
@@ -13,7 +13,7 @@ End-to-end data analytics project on 480,000+ US domestic flight records — fro
 | Phase 5 | GitHub Portfolio | ✅ Complete|
 
 ---
-## 🎯 Business Problem
+## Business Problem
 
 Flight delays cost airlines, airports, and passengers billions of dollars every year, but the causes are rarely a single factor — weather, air traffic congestion, carrier operations, and aircraft turnaround all interact differently depending on the route, carrier, and time of year. This project asks three practical questions a real airline operations or analytics team would care about:
 
@@ -25,7 +25,7 @@ Can delay be predicted before departure using only information available ahead o
 
 The project answers all three through a full pipeline: raw data → cloud database → interactive dashboard → statistical analysis → predictive model.
 
-## 🗂️ Data Source
+## Data Source
 
 Provider: Bureau of Transportation Statistics (BTS), US Department of Transportation
 Dataset: On-Time Performance Reporting
@@ -38,7 +38,7 @@ Why sampled? Neon's free tier has a 512 MB storage limit. A balanced monthly sam
 
 ---
 
-## 🗄️ Database Schema
+##Database Schema
 
 Four normalized tables in cloud PostgreSQL (Neon):
 
@@ -75,7 +75,7 @@ AIRPORTS ───────────────────────�
 
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 | Tool | Purpose |
 |---|---|
@@ -89,7 +89,7 @@ AIRPORTS ───────────────────────�
 
 ---
 
-## 🔄 ETL Pipeline
+## ETL Pipeline
 
 File: notebooks/01_etl_pipeline.ipynb
 
@@ -125,7 +125,7 @@ NaN delay-cause columns filled with 0, since a null there means "not a contribut
 
 ---
 
-## 📊 Power BI Dashboard (5 Pages)
+## Power BI Dashboard (5 Pages)
 
 | Page | Focus |
 |---|---|
@@ -135,7 +135,7 @@ NaN delay-cause columns filled with 0, since a null there means "not a contribut
 | 4. Airport Network Performance Map | Busiest airports/states, geographic delay map |
 | 5. Flight Demand Trend Analysis | Seasonal demand, carrier market share, on-time funnel |
 
-Screenshots: [`dashboard/screenshots/`]([dashboard/screenshots/](https://github.com/Harsh-Dubey0/US-Airline-On-Time-Performance-Analytics-2025-/tree/main/Dashboard))
+
 
 ### Headline Metrics (Page 1 — Executive Overview)
 
@@ -148,7 +148,7 @@ Screenshots: [`dashboard/screenshots/`]([dashboard/screenshots/](https://github.
 
 ---
 
-## 🔍 Exploratory Data Analysis (Python)
+## Exploratory Data Analysis (Python)
 
 **File:** `notebooks/03_deep_eda.ipynb`
 
@@ -162,7 +162,6 @@ Key findings from statistical and visual analysis:
 - **Cancellation causes differ from delay causes:** weather alone accounts for 62.5% of all cancellations, even though it's only a moderate driver of delay minutes — when weather is bad enough, airlines tend to cancel outright rather than absorb the delay.
 - **Carrier "fingerprints" vary:** Hawaiian Airlines' delays are almost entirely self-inflicted (carrier delay), while Spirit's are dominated by air traffic congestion (NAS delay) — likely reflecting differences in route networks.
 
-Full notebook with all visualizations: [`notebooks/03_deep_eda.ipynb`](notebooks/03_deep_eda.ipynb)
 
 ---
 
@@ -193,7 +192,7 @@ Full notebook with all visualizations: [`notebooks/03_deep_eda.ipynb`](notebooks
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 US-Airline-On-Time-Performance-Analytics-2025/
@@ -235,7 +234,7 @@ US-Airline-On-Time-Performance-Analytics-2025/
 
 ---
 
-## 🚀 How to Reproduce
+## How to Reproduce
 
 ### 1. Get the data
 Download the BTS On-Time Performance dataset for 2025 from https://www.transtats.bts.gov and save it as `bts_ontime_2025.csv` in a Google Drive folder.
